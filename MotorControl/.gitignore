@@ -1,0 +1,7 @@
+# FreeCAD auto-backups and manual version snapshots (git tracks history now)
+*.FCBak
+FreeCAD/*_v[0-9]*.FCStd
+
+# OS/editor cruft
+Thumbs.db
+desktop.ini
