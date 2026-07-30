@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__kicad__pcb_get_board_as_string",
+      "mcp__kicad__kicad_get_tools_in_category",
+      "mcp__kicad__lib_search_footprints",
+      "mcp__kicad__kicad_list_recent_projects",
+      "mcp__kicad__kicad_get_version",
+      "mcp__kicad__kicad_get_project_info",
+      "mcp__kicad__kicad_set_project"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "kicad",
+    "freecad"
+  ]
+}
